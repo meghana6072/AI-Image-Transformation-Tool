@@ -1,0 +1,765 @@
+2025-11-11 14:28:48,731 DEBUG    root            Loaded Command Group: ['gcloud', 'components']
+2025-11-11 14:28:48,735 DEBUG    root            Loaded Command Group: ['gcloud', 'components', 'update']
+2025-11-11 14:28:48,736 DEBUG    root            Running [gcloud.components.update] with arguments: [--compile-python: "True", --quiet: "True", COMPONENT-IDS:6: "['core', 'gcloud-deps', 'bq', 'gcloud', 'gcloud-crc32c', 'gsutil']"]
+2025-11-11 14:28:48,737 INFO     ___FILE_ONLY___ Beginning update. This process may take several minutes.
+
+2025-11-11 14:28:48,779 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:48,792 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components-2.json HTTP/1.1" 200 233155
+2025-11-11 14:28:48,802 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,802 INFO     ___FILE_ONLY___ 
+Your current Google Cloud CLI version is: 547.0.0
+
+2025-11-11 14:28:48,803 INFO     ___FILE_ONLY___ Installing components from version: 547.0.0
+
+2025-11-11 14:28:48,803 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,803 DEBUG    root            Chosen display Format:table[box,title="These components will be removed."](details.display_name:label=Name:align=left,version.version_string:label=Version:align=right,data.size.size(zero="",min=1048576):label=Size:align=right)
+2025-11-11 14:28:48,803 DEBUG    root            Chosen display Format:table[box,title="These components will be updated."](details.display_name:label=Name:align=left,version.version_string:label=Version:align=right,data.size.size(zero="",min=1048576):label=Size:align=right)
+2025-11-11 14:28:48,804 DEBUG    root            Chosen display Format:table[box,title="These components will be installed."](details.display_name:label=Name:align=left,version.version_string:label=Version:align=right,data.size.size(zero="",min=1048576):label=Size:align=right)
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ ┌──────────────────────────────────────────────────────────────────────────────┐
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ │                     These components will be installed.                      │
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ ├─────────────────────────────────────────────────────┬────────────┬───────────┤
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ │                         Name                        │  Version   │    Size   │
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,846 INFO     ___FILE_ONLY___ ├─────────────────────────────────────────────────────┼────────────┼───────────┤
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ BigQuery Command Line Tool                         
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___     2.1.25
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___   1.8 MiB
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ BigQuery Command Line Tool (Platform Specific)     
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___     2.1.25
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,847 INFO     ___FILE_ONLY___   < 1 MiB
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ Bundled Python 3.13 (Platform Specific)            
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___     3.13.7
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ 138.6 MiB
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ Cloud Storage Command Line Tool                    
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___       5.35
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,848 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___  12.4 MiB
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ Cloud Storage Command Line Tool (Platform Specific)
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___       5.35
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___   < 1 MiB
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ Google Cloud CLI Core Libraries (Platform Specific)
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,849 INFO     ___FILE_ONLY___ 2025.10.31
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___   < 1 MiB
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ Google Cloud CRC32C Hash Tool (Platform Specific)  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___      1.0.0
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___   1.5 MiB
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ gcloud cli dependencies (Platform Specific)        
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,850 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ 2021.04.16
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ │ 
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___   < 1 MiB
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___  
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ │
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ └─────────────────────────────────────────────────────┴────────────┴───────────┘
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,851 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:48,854 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:48,864 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/RELEASE_NOTES HTTP/1.1" 200 1523224
+2025-11-11 14:28:49,389 INFO     ___FILE_ONLY___ For the latest full release notes, please visit:
+  https://cloud.google.com/sdk/release_notes
+
+
+2025-11-11 14:28:49,390 INFO     ___FILE_ONLY___ Performing in place update...
+
+
+2025-11-11 14:28:49,392 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:49,392 INFO     ___FILE_ONLY___ ╠═ Downloading: BigQuery Command Line Tool                  ═╣
+
+2025-11-11 14:28:49,392 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:49,395 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:49,410 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-bq-20251024121634.tar.gz HTTP/1.1" 200 1911793
+2025-11-11 14:28:49,422 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,422 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,422 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,422 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,423 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,425 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,427 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:49,429 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:49,429 INFO     ___FILE_ONLY___ ╠═ Downloading: BigQuery Command Line Tool (Platform Spe... ═╣
+
+2025-11-11 14:28:49,429 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:49,432 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:49,444 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-bq-nix-20251031202127.tar.gz HTTP/1.1" 200 1932
+2025-11-11 14:28:49,444 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:49,444 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:49,446 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:49,446 INFO     ___FILE_ONLY___ ╠═ Downloading: Bundled Python 3.13                         ═╣
+
+2025-11-11 14:28:49,446 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:49,446 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:49,446 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:49,448 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:49,448 INFO     ___FILE_ONLY___ ╠═ Downloading: Bundled Python 3.13 (Platform Specific)     ═╣
+
+2025-11-11 14:28:49,448 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:49,451 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:49,467 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-bundled-python3-unix-linux-x86_64-20251107144733.tar.gz HTTP/1.1" 200 145334617
+2025-11-11 14:28:49,962 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,965 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,968 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,970 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,973 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,975 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,978 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,980 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,983 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,986 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,988 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,991 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,993 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,996 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:49,998 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,001 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,003 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,006 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,008 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,011 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,013 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,016 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,018 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,021 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,023 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,026 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,028 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,031 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,033 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,036 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,038 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,041 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,043 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,046 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,048 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,051 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,053 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,056 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,058 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,060 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,063 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,065 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,068 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,070 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,073 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,075 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,077 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,080 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,082 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,085 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,087 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,090 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,092 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,094 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,097 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,099 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,102 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,104 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,106 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,109 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,109 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,111 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,111 INFO     ___FILE_ONLY___ ╠═ Downloading: Cloud Storage Command Line Tool             ═╣
+
+2025-11-11 14:28:50,111 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,114 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:50,129 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-gsutil-20250627154417.tar.gz HTTP/1.1" 200 12962791
+2025-11-11 14:28:50,178 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,178 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,178 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,179 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,179 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,179 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,180 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,180 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,180 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,180 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,181 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,181 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,181 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,181 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,182 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,182 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,182 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,183 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,183 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,183 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,183 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,184 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,184 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,184 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,184 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,185 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,185 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,185 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,185 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,186 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,186 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,186 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,186 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,187 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,187 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,187 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,188 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,188 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,188 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,188 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,189 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,189 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,189 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,189 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,190 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,190 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,190 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,191 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,191 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,191 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,191 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,192 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,192 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,192 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,192 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,193 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,193 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,193 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,194 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,194 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,194 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,196 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,196 INFO     ___FILE_ONLY___ ╠═ Downloading: Cloud Storage Command Line Tool (Platfor... ═╣
+
+2025-11-11 14:28:50,196 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,199 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:50,208 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-gsutil-nix-20251031202127.tar.gz HTTP/1.1" 200 1949
+2025-11-11 14:28:50,209 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,209 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,210 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,211 INFO     ___FILE_ONLY___ ╠═ Downloading: Default set of gcloud commands              ═╣
+
+2025-11-11 14:28:50,211 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,211 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,211 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,212 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,213 INFO     ___FILE_ONLY___ ╠═ Downloading: Google Cloud CLI Core Libraries (Platfor... ═╣
+
+2025-11-11 14:28:50,213 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,215 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:50,227 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-core-nix-20251031202127.tar.gz HTTP/1.1" 200 2326
+2025-11-11 14:28:50,228 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,228 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,229 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,229 INFO     ___FILE_ONLY___ ╠═ Downloading: Google Cloud CRC32C Hash Tool               ═╣
+
+2025-11-11 14:28:50,230 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,230 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,230 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,231 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,231 INFO     ___FILE_ONLY___ ╠═ Downloading: Google Cloud CRC32C Hash Tool (Platform ... ═╣
+
+2025-11-11 14:28:50,231 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,234 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:50,244 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-gcloud-crc32c-linux-x86_64-20251031202127.tar.gz HTTP/1.1" 200 1531280
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,255 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,257 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,258 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,259 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,260 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,261 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,262 INFO     ___FILE_ONLY___ ╠═ Downloading: gcloud cli dependencies (Platform Specific) ═╣
+
+2025-11-11 14:28:50,262 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,264 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): dl.google.com:443
+2025-11-11 14:28:50,277 DEBUG    urllib3.connectionpool https://dl.google.com:443 "GET /dl/cloudsdk/channels/rapid/components/google-cloud-sdk-gcloud-deps-linux-x86_64-20210416153011.tar.gz HTTP/1.1" 200 104
+2025-11-11 14:28:50,277 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,277 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,279 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,279 INFO     ___FILE_ONLY___ ╠═ Installing: BigQuery Command Line Tool                   ═╣
+
+2025-11-11 14:28:50,279 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,378 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,381 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,384 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,386 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,389 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,391 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,393 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,396 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,398 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,400 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,402 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,404 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,407 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,409 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,411 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,413 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,416 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,419 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,422 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,424 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,426 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,428 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,430 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,432 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,434 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,436 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,438 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,440 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,442 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,444 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,445 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,447 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,449 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,452 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,454 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,456 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,458 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,462 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,472 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,477 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,479 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,481 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,484 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,486 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,488 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,493 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,495 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,497 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,500 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,502 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,504 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,506 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,509 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,511 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,513 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,515 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,518 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,520 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,522 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,524 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:50,524 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,532 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,533 INFO     ___FILE_ONLY___ ╠═ Installing: BigQuery Command Line Tool (Platform Spec... ═╣
+
+2025-11-11 14:28:50,533 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,533 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,533 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,538 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,538 INFO     ___FILE_ONLY___ ╠═ Installing: Bundled Python 3.13                          ═╣
+
+2025-11-11 14:28:50,538 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:50,541 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:50,541 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:50,543 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:50,543 INFO     ___FILE_ONLY___ ╠═ Installing: Bundled Python 3.13 (Platform Specific)      ═╣
+
+2025-11-11 14:28:50,543 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:53,626 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:53,641 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:53,655 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:55,965 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:55,988 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,015 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,034 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,062 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,079 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,174 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,191 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,208 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,239 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,275 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,291 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,309 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,328 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,346 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,365 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,383 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,405 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,422 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:56,573 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,051 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,076 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,096 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,107 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,120 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,131 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,143 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,155 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,168 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,180 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,191 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,203 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,214 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,226 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,238 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,250 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,262 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,274 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,286 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,298 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,309 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,321 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,333 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,345 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,356 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,368 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,380 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,391 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,404 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,415 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,439 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,451 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,463 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,474 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,486 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:57,486 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:57,548 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:57,549 INFO     ___FILE_ONLY___ ╠═ Installing: Cloud Storage Command Line Tool              ═╣
+
+2025-11-11 14:28:57,549 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,100 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,113 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,126 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,137 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,148 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,183 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,196 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,211 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,225 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,240 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,256 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,267 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,278 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,287 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,296 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,312 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,325 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,334 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,345 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,355 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,365 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,377 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,387 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,398 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,407 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,416 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,427 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,440 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,455 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,466 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,478 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,498 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,512 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,531 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,544 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,560 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,569 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,580 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,615 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,628 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,639 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,649 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,659 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,669 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,679 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,688 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,698 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,707 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,716 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,728 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,742 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,761 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,773 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,787 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,798 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,813 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,829 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,849 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,864 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,882 INFO     ___FILE_ONLY___ ═
+2025-11-11 14:28:58,882 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,912 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:58,912 INFO     ___FILE_ONLY___ ╠═ Installing: Cloud Storage Command Line Tool (Platform... ═╣
+
+2025-11-11 14:28:58,912 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,913 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:58,913 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,917 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:58,917 INFO     ___FILE_ONLY___ ╠═ Installing: Default set of gcloud commands               ═╣
+
+2025-11-11 14:28:58,917 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,920 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:58,920 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,922 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:58,922 INFO     ___FILE_ONLY___ ╠═ Installing: Google Cloud CLI Core Libraries (Platform... ═╣
+
+2025-11-11 14:28:58,922 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,923 INFO     ___FILE_ONLY___ ══════════════════════════════
+2025-11-11 14:28:58,923 INFO     ___FILE_ONLY___ ══════════════════════════════
+2025-11-11 14:28:58,923 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,927 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:58,927 INFO     ___FILE_ONLY___ ╠═ Installing: Google Cloud CRC32C Hash Tool                ═╣
+
+2025-11-11 14:28:58,927 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,930 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:58,930 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,931 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:58,931 INFO     ___FILE_ONLY___ ╠═ Installing: Google Cloud CRC32C Hash Tool (Platform S... ═╣
+
+2025-11-11 14:28:58,931 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,968 INFO     ___FILE_ONLY___ ══════════════════════════════
+2025-11-11 14:28:58,968 INFO     ___FILE_ONLY___ ══════════════════════════════
+2025-11-11 14:28:58,968 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,973 INFO     ___FILE_ONLY___ ╔════════════════════════════════════════════════════════════╗
+
+2025-11-11 14:28:58,973 INFO     ___FILE_ONLY___ ╠═ Installing: gcloud cli dependencies (Platform Specific)  ═╣
+
+2025-11-11 14:28:58,973 INFO     ___FILE_ONLY___ ╚
+2025-11-11 14:28:58,974 INFO     ___FILE_ONLY___ ════════════════════════════════════════════════════════════
+2025-11-11 14:28:58,974 INFO     ___FILE_ONLY___ ╝
+
+2025-11-11 14:28:58,979 DEBUG    root            Updating notification cache...
+2025-11-11 14:28:58,979 INFO     ___FILE_ONLY___ 
+
+2025-11-11 14:28:58,981 INFO     ___FILE_ONLY___ Performing post processing steps...
+2025-11-11 14:28:58,981 DEBUG    root            Executing command: ['/tools/google-cloud-sdk/bin/gcloud', 'components', 'post-process']
+2025-11-11 14:29:07,168 DEBUG    ___FILE_ONLY___ 
+2025-11-11 14:29:07,168 DEBUG    ___FILE_ONLY___ 
+2025-11-11 14:29:07,256 INFO     root            descriptor_list: [{'universeDomain': 'googleapis.com', 'universeShortName': '', 'authenticationDomain': 'auth.cloud.google.com', 'projectPrefix': '', 'cloudWebDomain': 'cloud.google.com', 'documentationDomain': 'cloud.google.com', 'version': '1.0.0', 'state': 'primary', 'artifactRegistryDomain': 'pkg.dev'}]
+2025-11-11 14:29:07,257 INFO     ___FILE_ONLY___ 
+Update done!
+
+
+2025-11-11 14:29:07,259 DEBUG    root            Chosen display Format:none
+2025-11-11 14:29:07,260 INFO     root            Display format: "none"
